@@ -1,0 +1,10 @@
+# Godot 4
+.godot/
+*.translation
+
+# Build artifacts and local secrets
+build/*
+!build/.gdignore
+*.keystore
+*.jks
+*.idsig

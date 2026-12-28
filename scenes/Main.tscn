@@ -1,0 +1,54 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1_main"]
+[ext_resource type="Texture2D" path="res://assets/sprites/background.svg" id="2_background"]
+[ext_resource type="Texture2D" path="res://assets/sprites/rail.svg" id="3_rail"]
+[ext_resource type="PackedScene" path="res://scenes/Claw.tscn" id="4_claw"]
+[ext_resource type="PackedScene" path="res://scenes/UI.tscn" id="5_ui"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape_wall_side"]
+size = Vector2(32, 1460)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape_floor"]
+size = Vector2(1020, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape_divider"]
+size = Vector2(20, 502)
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(540, 960)
+texture = ExtResource("2_background")
+
+[node name="Rail" type="Sprite2D" parent="."]
+position = Vector2(540, 358)
+texture = ExtResource("3_rail")
+
+[node name="PlayfieldWalls" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="LeftWall" type="CollisionShape2D" parent="PlayfieldWalls"]
+position = Vector2(62, 982)
+shape = SubResource("RectangleShape_wall_side")
+
+[node name="RightWall" type="CollisionShape2D" parent="PlayfieldWalls"]
+position = Vector2(1018, 982)
+shape = SubResource("RectangleShape_wall_side")
+
+[node name="Floor" type="CollisionShape2D" parent="PlayfieldWalls"]
+position = Vector2(540, 1728)
+shape = SubResource("RectangleShape_floor")
+
+[node name="ChuteDivider" type="CollisionShape2D" parent="PlayfieldWalls"]
+position = Vector2(252, 1461)
+shape = SubResource("RectangleShape_divider")
+
+[node name="Toys" type="Node2D" parent="."]
+
+[node name="Claw" parent="." instance=ExtResource("4_claw")]
+position = Vector2(560, 358)
+
+[node name="UI" parent="." instance=ExtResource("5_ui")]

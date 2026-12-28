@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43138f"/>
+      <stop offset="0.55" stop-color="#251060"/>
+      <stop offset="1" stop-color="#12062f"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7df5ff"/>
+      <stop offset="0.5" stop-color="#ff5ad9"/>
+      <stop offset="1" stop-color="#ffe36e"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3f7ff"/>
+      <stop offset="0.45" stop-color="#9caee6"/>
+      <stop offset="1" stop-color="#4a58a0"/>
+    </linearGradient>
+    <linearGradient id="chick" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff38a"/>
+      <stop offset="0.6" stop-color="#ffd84f"/>
+      <stop offset="1" stop-color="#ffb32e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5ad9" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff5ad9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="14" y="14" width="484" height="484" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="330" r="210" fill="url(#glow)"/>
+  <rect x="30" y="30" width="452" height="452" rx="102" fill="none" stroke="url(#edge)" stroke-width="16"/>
+  <circle cx="256" cy="330" r="150" fill="none" stroke="#7df5ff" stroke-width="8" opacity="0.25"/>
+  <path d="M 92 144 L 122 104 L 138 104 L 108 144 Z" fill="#ffffff" opacity="0.1"/>
+  <path d="M 420 144 L 390 104 L 374 104 L 404 144 Z" fill="#ffffff" opacity="0.1"/>
+
+  <!-- Трофейная игрушка -->
+  <g stroke="#1b1438" stroke-width="12" stroke-linejoin="round">
+    <ellipse cx="256" cy="332" rx="82" ry="82" fill="url(#chick)"/>
+    <ellipse cx="188" cy="344" rx="22" ry="42" transform="rotate(22 188 344)" fill="#ffd34a"/>
+    <ellipse cx="324" cy="344" rx="22" ry="42" transform="rotate(-22 324 344)" fill="#ffd34a"/>
+    <path d="M 238 256 Q 232 220 262 220 Q 262 236 274 240 Q 292 228 304 250 Z" fill="#ffd94a"/>
+  </g>
+  <ellipse cx="256" cy="372" rx="52" ry="32" fill="#fff3ad" opacity="0.75"/>
+  <circle cx="226" cy="310" r="13" fill="#24152b"/>
+  <circle cx="286" cy="310" r="13" fill="#24152b"/>
+  <circle cx="221" cy="305" r="5" fill="#ffffff"/>
+  <circle cx="281" cy="305" r="5" fill="#ffffff"/>
+  <path d="M 232 338 Q 256 318 280 338 Q 276 356 256 360 Q 236 356 232 338 Z" fill="#ff8a2a" stroke="#1b1438" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="198" cy="346" r="14" fill="#ff7f9e" opacity="0.55"/>
+  <circle cx="314" cy="346" r="14" fill="#ff7f9e" opacity="0.55"/>
+
+  <!-- Клешня -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 196 196 C 122 252 112 376 196 414" stroke="#1b1438" stroke-width="44"/>
+    <path d="M 316 196 C 390 252 400 376 316 414" stroke="#1b1438" stroke-width="44"/>
+    <path d="M 196 196 C 122 252 112 376 196 414" stroke="url(#metal)" stroke-width="26"/>
+    <path d="M 316 196 C 390 252 400 376 316 414" stroke="url(#metal)" stroke-width="26"/>
+  </g>
+  <line x1="256" y1="52" x2="256" y2="120" stroke="#dbe6ff" stroke-width="14" stroke-linecap="round"/>
+  <rect x="242" y="42" width="28" height="34" rx="12" fill="#6f7fc4" stroke="#1b1438" stroke-width="9"/>
+  <rect x="166" y="104" width="180" height="98" rx="34" fill="url(#metal)" stroke="#1b1438" stroke-width="12"/>
+  <rect x="204" y="130" width="104" height="42" rx="16" fill="#1d1848" stroke="#0f0b28" stroke-width="8"/>
+  <circle cx="232" cy="151" r="10" fill="#7df5ff"/>
+  <rect x="250" y="145" width="38" height="12" rx="6" fill="#7df5ff" opacity="0.8"/>
+
+  <!-- Искры -->
+  <path d="M 108 318 L 116 338 L 136 346 L 116 354 L 108 374 L 100 354 L 80 346 L 100 338 Z" fill="#ffe36e"/>
+  <path d="M 406 218 L 412 232 L 426 238 L 412 244 L 406 258 L 400 244 L 386 238 L 400 232 Z" fill="#7df5ff"/>
+  <path d="M 398 392 L 403 403 L 414 408 L 403 413 L 398 424 L 393 413 L 382 408 L 393 403 Z" fill="#ff9be4"/>
+</svg>
